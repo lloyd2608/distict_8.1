@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2f0ea">
+  <title>Sneakers — District 8</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="announcement"><span>Free express shipping on orders over GH₵150</span><span>New drops every Friday</span>
+  </div>
+  <header class="header">
+    <a class="brand" href="index.html"
+      aria-label="District 8 home"><span>D8</span><strong>DISTRICT<em>8</em></strong></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="shop.html" aria-current="page">New drops</a><a href="shop.html?category=Men">Men</a><a
+        href="shop.html?category=Women">Women</a><a href="shop.html?category=Sneakers">Sneakers</a>
+    </nav>
+    <div class="header-actions"><button class="icon-button search-button" aria-label="Search" data-search-open><svg
+          viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"></circle>
+          <path d="m16 16 5 5"></path>
+        </svg></button><button class="cart-button" data-cart-open aria-label="Open shopping bag">Bag <span
+          data-cart-count>0</span></button><button class="menu-button" aria-label="Toggle menu"
+        aria-expanded="false">Menu</button></div>
+  </header>
+
+  <main>
+    <section class="shop-head">
+      <p class="eyebrow">The full collection</p>
+      <h1>Find your pair.</h1>
+      <p>New releases, everyday icons and future favourites.</p>
+    </section>
+    <section class="shop-section">
+      <div class="toolbar">
+        <div class="filters" id="filters" aria-label="Filter sneakers"></div>
+        <div class="toolbar-actions"><input id="search" type="search" placeholder="Search sneakers"
+            aria-label="Search sneakers"><select id="sort" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select></div>
+      </div>
+      <p class="result-count" id="result-count"></p>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">DISTRICT <em>8</em></div>
+    <div class="footer-contact shop-contact">
+      <p>Contact</p><a href="https://district8.example">district8.example</a><a href="tel:+233552428676">+233 55 242
+        8676</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> District 8</span><span>Instagram / TikTok / X</span>
+    </div>
+  </footer>
+
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" aria-hidden="true" aria-label="Shopping bag">
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">Your selection</p>
+        <h2>Shopping bag</h2>
+      </div><button class="icon-button" data-cart-close aria-label="Close bag">×</button>
+    </div>
+    <ul class="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Subtotal</span><strong>GH₵0.00</strong></div><button class="button full"
+        data-checkout>Checkout <span>→</span></button>
+    </div>
+  </aside>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search products" aria-hidden="true"><button
+      class="icon-button search-close" data-search-close aria-label="Close search">×</button><label>What are you looking
+      for?<input id="global-search" type="search" placeholder="Search sneakers"></label></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+
+</html>
